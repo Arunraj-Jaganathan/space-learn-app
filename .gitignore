@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Python backend
+backend/.env
+backend/**/__pycache__/
+backend/.venv/
+
+# Local overrides
+.env.development.local
